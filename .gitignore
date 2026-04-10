@@ -1,0 +1,9 @@
+# Data files (large / proprietary)
+*.tsv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
